@@ -1,7 +1,8 @@
 const allowedStatuses = new Set(["open", "in_progress", "done"]);
 const allowedAssignees = new Set(["", "物業經理", "主委", "副主委", "監委", "財委", "機電委員", "公關委員", "環保委員", "夜班人員", "日班人員", "清潔人員"]);
 const jsonHeaders = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-content-type-options": "nosniff" };
-const ITERATIONS = 600000;
+// The Workers Web Crypto runtime rejects PBKDF2 iteration counts above 100,000.
+const ITERATIONS = 100000;
 const SESSION_MS = 12 * 60 * 60 * 1000;
 const enc = new TextEncoder();
 function reply(body, status = 200) { return new Response(JSON.stringify(body), { status, headers: jsonHeaders }); }
