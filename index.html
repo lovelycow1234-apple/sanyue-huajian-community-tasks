@@ -12,11 +12,41 @@
     @media(max-width:560px){.top{margin-bottom:25px}.sync{max-width:120px;font-size:12px;text-align:right}.hero{display:block}.date-chip{display:inline-block;margin-top:16px;text-align:left}.stats{gap:8px}.stat{padding:13px 11px;display:block}.stat span{display:block;font-size:12px}.stat strong{display:block;margin-top:8px;font-size:23px}.bar{align-items:stretch;flex-direction:column}.tabs{justify-content:space-between}.tab{flex:1;padding:8px 6px;font-size:13px}.add{width:100%}.cards{grid-template-columns:1fr}.column{padding:12px}.date-time{grid-template-columns:1fr 105px}}
     .contracts-panel{margin:0 0 18px;padding:17px;border:1px solid var(--line);border-radius:16px;background:#fff}.contracts-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.contracts-head h2{margin:0;font-size:18px}.contracts-head p{margin:3px 0 0;color:var(--muted);font-size:13px}.contracts-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.contract-card{padding:13px;border:1px solid var(--line);border-radius:12px;background:#fbfcfa}.contract-title{font-weight:700}.contract-meta{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px;color:var(--muted);font-size:13px}.contract-actions{display:flex;gap:4px;margin-top:8px}.contract-empty{padding:14px 4px;color:var(--muted);font-size:14px}.date-filter{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#fff}.date-filter label{font-size:13px;font-weight:700;color:#526158}.date-filter input{width:150px;padding:8px 9px;border:1px solid #dce3dc;border-radius:9px;background:#fff;color:var(--ink);font-size:14px}.date-filter span{color:var(--muted);font-size:13px}.date-filter .range-hint{margin-left:auto;font-size:12px}.clear-range{padding:7px 10px;border:0;border-radius:8px;background:#eef2ee;color:var(--green);font-size:13px;font-weight:650}.clear-range:hover{background:var(--mint)}.date-error{width:100%;color:var(--rose)!important;font-size:12px!important}
     @media(max-width:560px){.contracts-head{align-items:stretch;flex-direction:column}.contracts-list{grid-template-columns:1fr}.date-filter{gap:7px}.date-filter label{width:100%}.date-filter input{flex:1;min-width:110px;width:auto}.date-filter .range-hint{width:100%;margin:0}}
-  </style>
+    #financePanel[hidden]{display:none}#financePanel summary{color:#32694f}.financeRow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #dde5df}.financeRow span{flex:1;min-width:140px;overflow-wrap:anywhere}#financeForm{margin:16px 0}#financePanel input,#financePanel select{display:block;max-width:100%;margin-top:6px}#financePanel small{color:#52675c}
+  [hidden]{display:none!important}.tools{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}.tools button{border:1px solid #cbdacf;background:white;color:#32694f;border-radius:12px;font:inherit;padding:12px 18px;cursor:pointer}.tools button:hover{background:#e6efe8}.tools #addButton{margin-left:auto;background:#32694f;color:white}.sheet,#financePanel.sheet{width:min(760px,94vw);max-height:90dvh;overflow:auto;margin:auto;padding:0;border:none;border-radius:20px}.sheet .contracts-panel{padding:0;border:0}.sheet .contracts-list{grid-template-columns:1fr}.sheet summary{cursor:pointer;color:#32694f;padding:12px 0}.sheet select{padding:9px;border:1px solid #cad8ce;border-radius:9px;background:white}.column-head{padding:8px 4px 16px}.column-title{font-size:19px}.column .count{font-size:20px}.hero{margin-bottom:20px}@media(max-width:650px){.tools{display:grid;grid-template-columns:1fr 1fr}.tools button,.tools #addButton{margin:0;width:100%;padding:11px 4px}.board{grid-template-columns:1fr}.sheet .dialog-body{padding:17px}} #board{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.fold,#financePanel.fold{margin:12px 0 0;padding:0;background:white;border:1px solid #dae4dd;border-radius:16px;overflow:hidden}
+#board .fold{margin:0}.fold>summary,.item>summary,#financePanel.fold>summary{display:flex;align-items:center;gap:14px;list-style:none;padding:19px 22px;cursor:pointer;font-size:19px;font-weight:650;color:#264a38}
+.fold summary::-webkit-details-marker{display:none}.fold summary:hover{background:#f3f8f4}
+.fold>summary:after,.item>summary:after{content:'';width:8px;height:8px;border:solid #47755b;border-width:0 2px 2px 0;transform:rotate(45deg);margin-left:auto;flex:none}
+details[open].fold>summary:after,.item[open]>summary:after{transform:rotate(225deg)}
+.fold[open]>summary{background:#edf5ef}.fold .count{font-size:16px;padding:3px 10px;background:#e2eee5;color:#295840;border-radius:20px}
+.fold .cards{display:block;padding:0 20px}.item+.item{border-top:1px solid #e4ebe5}.item>summary{padding:16px 4px;font-weight:500;font-size:17px}.item>summary span{flex:1;overflow-wrap:anywhere}.item small{color:#65756c;font-size:14px}
+.item .card{margin-bottom:14px;background:#fafcf9;box-shadow:none}.item label.title{cursor:pointer;text-decoration:none;font-size:15px}.fold .contracts-panel,.financeBody{padding:18px;margin:0;border:0}.fold .contracts-list{grid-template-columns:1fr}.tools{justify-content:flex-end}.tools #addButton{margin-left:0}
+@media(max-width:600px){.item>summary{display:grid;grid-template-columns:1fr auto;gap:5px}.item small{grid-column:1}.item>summary:after{grid-area:1/2/3/3}.fold .cards{padding:0 14px}.fold .actions{flex-wrap:wrap}}
+#duePanel{background:#fffbef;border:1px solid #eddfb9;color:#725421;padding:17px 20px;border-radius:16px;margin-bottom:20px}#duePanel strong{font-size:19px}#dueRows{max-height:245px;overflow:auto;margin-top:10px}#dueRows button{display:flex;align-items:center;gap:14px;flex-wrap:wrap;width:100%;background:transparent;color:#263d32;border:0;border-top:1px solid #eee4c9;cursor:pointer;padding:13px 0;text-align:left;font:inherit}#dueRows b{color:#935a10;font-size:14px}#dueRows .expired{color:#ad382d}#dueRows span{flex:1;min-width:130px;overflow-wrap:anywhere}#dueRows button:hover span{text-decoration:underline}#dueRows small{color:#586457}.fold{scroll-margin-top:16px}@media(max-width:650px){#dueRows button{gap:6px}#dueRows small{width:100%}#duePanel>small{display:block}}
+  #returnBar{position:fixed;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:10}
+  #returnTop{min-height:44px;padding:10px 17px;border:1px solid #fff;border-radius:24px;background:#32694f;color:white;box-shadow:0 3px 12px #18372530;font:inherit;font-weight:600;cursor:pointer}
+  body:has(dialog[open]) #returnBar,body:has(input:focus,textarea:focus,select:focus) #returnBar{display:none}
+  #returnTop:hover{background:#224d39}
+  #returnTop:focus-visible{outline:3px solid #b77719;outline-offset:3px}
+  html{scroll-padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+  @media(max-width:760px){#returnBar{right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}}
+  #contractsList{display:block}.agreement{display:flex;align-items:center;gap:12px;border-top:1px solid #e2e9e3;padding:14px 0}.agreementInfo{background:none;border:0;text-align:left;font:inherit;line-height:1.7;color:#22362c;padding:0;flex:1;min-width:0;overflow-wrap:anywhere;cursor:pointer}.agreementInfo strong,.agreementInfo span{display:block}.agreementInfo span{font-size:14px;color:#50665a}.agreementInfo:hover strong{color:#30684f;text-decoration:underline}.agreementActions{display:flex;gap:4px}.agreementActions button{min-height:40px;color:#32694f}.agreementActions button:last-child{color:#994a40}#agreementBody{white-space:pre-wrap;overflow-wrap:anywhere;line-height:2}#contractsPanel .contracts-head p{display:none}@media(max-width:720px){.agreement{display:block;padding:12px 0}.agreementActions{justify-content:flex-end}.agreementInfo{width:100%}}
+  .item .pendingTag,.item .activeTag{font-size:13px;padding:4px 10px;border-radius:12px;background:#fff1d7;color:#854e14;white-space:nowrap}.item .activeTag{background:#def2e6;color:#22593f}
+ @media(max-width:600px){.item summary b{justify-self:start}.item summary span{grid-column:1}.item>summary:after{grid-row:1/-1}}
+  .fold>summary .rowNote{font-size:14px;color:#536a5d;font-weight:400;flex:1;min-width:0}.fold>summary .rowAdd{margin-left:auto;white-space:nowrap;flex:none;background:#32694f;color:white;border:none;border-radius:9px;font:inherit;font-size:15px;padding:9px 14px;cursor:pointer}.fold>summary:has(.rowAdd):after{margin-left:0}.fold>summary .column-title{flex:none}#periodLabel{margin-top:12px}
+ @media(max-width:650px){.fold>summary:has(.rowAdd){gap:6px;padding:12px 8px;font-size:15px}.fold>summary .column-title{font-size:15px}.fold>summary .rowNote{font-size:12px;line-height:1.3}.fold>summary .rowAdd{font-size:13px;padding:10px 6px}.fold>summary .count{padding:2px 5px;font-size:13px}}
+ #totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 18px}
+#totals button{display:flex;align-items:center;justify-content:space-between;background:white;border:1px solid #dce5dd;border-radius:15px;color:#40544a;padding:14px 19px;font:inherit}
+#totals strong{color:#32694f;font-size:29px;line-height:1.25;font-variant-numeric:tabular-nums}
+#totals button:hover{border-color:#548169;background:#f8fcf8}#totals #renewTotal{color:#935910}
+@media(max-width:650px){#totals{gap:6px}#totals button{flex-direction:column;padding:10px 1px;font-size:14px;gap:4px}#totals strong{font-size:24px}}
+#doneScope{font-size:12px;color:#53695d}.doneChoices{display:flex;gap:3px;margin-left:auto}.doneChoices button{font:inherit;font-size:14px;border:0;background:transparent;color:#32694f;padding:8px 10px;border-radius:9px}.doneChoices button[aria-pressed=true]{background:#32694f;color:white}.fold>summary:has(.doneChoices):after{margin-left:0}.doneCaption{font-size:14px;color:#52675a;padding:12px 0} @media(max-width:600px){.fold>summary:has(.doneChoices){gap:5px;padding:12px 8px;flex-wrap:wrap}.doneChoices button{font-size:13px;padding:9px 6px}.doneChoices{gap:0}.fold:has(.doneChoices) .column-title{font-size:15px}#doneScope{font-size:11px}}</style>
 </head>
 <body>
   <main class="wrap">
-    <header class="top">
+    <header class="top" id="pageTop" tabindex="-1">
       <div class="brand"><span class="mark" aria-hidden="true">🌿</span><span>三月花見社區</span></div>
       <div style="display:flex;align-items:center;gap:10px"><button class="mini" id="loginButton" type="button">登入</button><span id="signedIn" hidden></span><button class="mini" id="adminButton" type="button" hidden>帳號管理</button><button class="mini" id="logoutButton" type="button" hidden>登出</button><div class="sync" id="syncState" aria-live="polite"><span class="sync-dot"></span><span id="syncText">連線中…</span></div></div>
     </header>
@@ -24,101 +54,474 @@
       <div><p class="eyebrow">COMMUNITY NOTICE BOARD</p><h1>工作公告欄</h1><p class="sub">社區交辦事項、處理進度與完成狀態，一起掌握。</p></div>
       <div class="date-chip"><small>今天</small><strong id="today"></strong></div>
     </section>
-    <section class="stats" id="workStats" aria-label="工作統計" hidden>
-      <div class="stat"><span>未完成工作</span><strong id="openStat">0</strong></div>
-      <div class="stat"><span>處理中</span><strong id="progressStat">0</strong></div>
-      <div class="stat"><span>已完成</span><strong id="doneStat">0</strong></div>
+    <nav id="totals" hidden aria-label="工作與合約統計">
+      <button id="goPending">未完成<strong id="pendingTotal">—</strong></button>
+      <button id="goDone">已完成 <small id="doneScope">近一個月</small><strong id="doneTotal">—</strong></button>
+      <button id="goRenew" title="已到提醒日且尚未完成續約">近期需續約<strong id="renewTotal">—</strong></button>
+    </nav>
+    <nav class="tools" id="tools" hidden><button id="jumpFinance" hidden>財務</button><button id="jumpContracts">年度合約</button><button id="workExport">匯出工作 PDF</button><button id="filtersBtn">篩選工作</button><button hidden class="rowAdd" id="addButton" type="button">＋ 新增工作</button></nav>
+    <aside id="duePanel" hidden><strong>到期公告</strong>　<small>已逾期及未來 7 天內到期（含今天）</small><div id="dueRows"></div></aside>
+    <section class="board" id="board" aria-label="工作公告欄" hidden>
+      <div class="loading" id="loading">正在載入共用公告…</div>
     </section>
-    <section class="contracts-panel" id="contractsPanel" hidden aria-labelledby="contractsTitle"><div class="contracts-head"><div><h2 id="contractsTitle">年度合約管制</h2><p>續約日前一個月建立待處理工作</p></div><button class="add" id="addContractButton" type="button">登入後新增合約</button></div><div class="contracts-list" id="contractsList"></div></section>
-    <div class="bar">
-      <div class="tabs" id="taskTabs" role="group" aria-label="公告篩選"><button class="tab active" data-filter="all">全部</button><button class="tab" data-filter="open">未完成</button><button class="tab" data-filter="done">已完成</button></div>
-      <button class="add" id="addButton" type="button">登入後新增工作</button>
-    </div>
-    <div class="date-filter" id="dateFilter" aria-label="事件日期區間篩選" hidden>
-      <label for="rangeStart">事件日期區間</label>
+    <details class="fold" hidden id="fixedPanel"><summary>固定項目 <span class="count" id="fixedCount">0</span><small class="rowNote">設定一次，按週期建立工作</small><button class="rowAdd" id="newFixed" type="button">＋ 新增項目</button></summary>
+      <div class="cards"><div id="fixedRows"></div></div>
+    </details>
+    <details class="fold" hidden id="contractListDialog"><summary>年度合約 <span class="count" id="contractCount"></span><small class="rowNote">月初或指定日期提醒</small><button class="rowAdd" id="addContractButton" type="button">＋ 新增合約</button></summary><section class="contracts-panel" id="contractsPanel" hidden ><p class="hint">另列管｜建築物公共安全檢查（三年一次） · 2029 年 3 月底前，尚未設定提醒日。</p><div class="contracts-list" id="contractsList"></div></section></details>
+    <details class="fold" hidden id="financePanel"><summary>財報資料室</summary><div class="financeBody">
+      <div class="financeRow">
+        <label>帳務月份<input id="financeMonth" type="month" required></label>
+        <label>資料種類<select id="financeKind"><option value="payable">應付帳款</option><option value="report">每月財報</option></select></label>
+      </div>
+      <p id="financeMessage" role="status"></p>
+      <div id="financeList"></div>
+    <details id="uploadFold"><summary>＋ 上傳新檔案</summary><form id="financeForm">
+        <label>選擇檔案<input type="file" id="financeFile" required accept=".pdf,.xlsx,.xls,.csv,.png,.jpg,.jpeg"></label>
+        <p class="hint">支援 PDF、Excel、CSV、PNG、JPG，每份上限 10 MB。同名檔案會分開保留。</p>
+        <button class="add" id="financeUpload">上傳檔案</button>
+      </form></details>
+      </div></details>
+    <p class="notice" id="publicNotice" hidden>未完成包含待確認與處理中。請勿填寫住戶電話、地址等私人資料。</p>
+  </main>
+<dialog class="sheet" id="doneDialog"><form class="dialog-body" id="doneForm">
+<div class="dialog-head"><h2>已完成工作</h2><button type="button" class="close" data-close="doneDialog" aria-label="關閉">×</button></div>
+<div class="field"><label for="doneFrom">實際完成日（起）</label><input id="doneFrom" type="date" required></div>
+<div class="field"><label for="doneTo">實際完成日（迄）</label><input id="doneTo" type="date" required></div>
+<p class="hint">包含起訖當日，依台北時間計算。</p><button class="save">套用區間</button></form></dialog><dialog class="sheet" id="backupDialog"><div class="dialog-body">
+<div class="dialog-head"><h2>網站資料備份</h2><button class="close" data-close="backupDialog" aria-label="關閉">×</button></div>
+<p>ZIP 包含工作、固定項目、年度合約、帳號基本資料、操作紀錄及財報原檔。請妥善保管。</p>
+<fieldset id="backupControls" style="border:none;padding:0">
+<button class="add" id="makeBackup">立即備份並下載 ZIP</button>
+<div class="field"><label for="backupPeriod">定期備份</label><select id="backupPeriod"><option value="off">關閉</option><option value="daily">每日</option><option value="weekly">每週（週一起）</option><option value="monthly">每月（1 日起）</option></select>
+<p class="hint">每期首次載入公告欄時備份。未設定伺服器排程時，無人開啟就不會執行。</p>
+<button class="mini" id="savePeriod">儲存週期</button></div>
+<div class="field"><label for="backupHistory">歷史備份（台北時間）</label><select id="backupHistory"></select><button class="mini" id="getBackup" disabled>下載所選備份</button></div></fieldset>
+<p role="status" id="backupMsg"></p></div></dialog>
+<dialog class="sheet" id="pdfDialog"><form class="dialog-body" id="pdfForm">
+<div class="dialog-head"><h2>匯出工作 PDF</h2><button type="button" class="close" data-close="pdfDialog" aria-label="關閉">×</button></div>
+<p>預設最近 30 天，包含期間內到期或完成的工作。獨立於首頁篩選。</p>
+<div class="field"><label for="pdfStart">開始日期</label><input id="pdfStart" type="date" required></div>
+<div class="field"><label for="pdfEnd">結束日期</label><input id="pdfEnd" type="date" required></div>
+<p class="error" id="pdfError" role="alert"></p><button class="save">下載工作 PDF</button></form></dialog>
+<dialog class="sheet" id="workInfo" aria-labelledby="workName"><div class="dialog-body"><div class="dialog-head"><h2 id="workName"></h2><button class="close" data-close="workInfo" aria-label="關閉">×</button></div><div id="workData"></div></div></dialog>
+ <dialog class="sheet" id="agreementDialog" aria-labelledby="agreementName"><div class="dialog-body"><div class="dialog-head"><h2 id="agreementName"></h2><button type="button" class="close" data-close="agreementDialog" aria-label="關閉">×</button></div><p id="agreementBody"></p><button type="button" id="agreementEdit" class="add">編輯</button></div></dialog>
+  <div id="returnBar" hidden><button id="returnTop" type="button">↑ 回到頂端</button></div>
+  <dialog class="sheet" id="filtersDialog" aria-label="篩選工作"><div class="dialog-body"><div class="dialog-head"><h2>篩選工作</h2><button type="button" class="close" aria-label="關閉" data-close="filtersDialog">×</button></div><div class="date-filter" id="dateFilter" aria-label="事件日期區間篩選" hidden>
+      <select id="frequencyFilter" aria-label="工作類型" style="width:auto"><option value="">全部類型</option><option value="daily">每日</option><option value="weekly">每週</option><option value="biweekly">每兩週</option><option value="triweekly">每三週</option><option value="monthly">每月</option><option value="bimonthly">每二月</option><option value="quarterly">每三個月</option><option value="yearly">每年</option><option value="once">不定期</option><option value="contract">合約提醒</option></select>
+      <label for="categoryFilter">事項分類</label><select id="categoryFilter" style="width:auto"><option value="">全部分類</option><option>財務</option><option>機電</option><option>弱電</option><option>其他</option><option>未分類</option></select>
+      <label for="dateBasis">查詢日期</label><select id="dateBasis"><option value="due">應完成日</option><option value="completed">實際完成日</option></select><label for="rangeStart">起訖日期</label>
       <input id="rangeStart" type="date" aria-label="事件開始日期">
       <span>至</span>
       <input id="rangeEnd" type="date" aria-label="事件結束日期">
       <button class="clear-range" id="clearRange" type="button">清除日期</button>
-      <span class="range-hint" id="rangeHint">未選日期，顯示全部工作（依應完成日期）</span>
+      <span class="range-hint" id="rangeHint">未限制應完成日期</span>
       <span class="date-error" id="dateError" hidden></span>
     </div>
-    <section class="board" id="board" aria-label="工作公告欄" hidden>
-      <div class="loading" id="loading">正在載入共用公告…</div>
-    </section>
-    <p class="notice" id="publicNotice" hidden>登入後可查看與管理社區工作及年度合約。請勿填寫住戶電話、地址等私人資料。</p>
-  </main>
+    <button class="add" id="applyRange" data-close="filtersDialog">查看結果</button></div></dialog>
+
   <dialog id="loginDialog"><form class="dialog-body" id="loginForm"><div class="dialog-head"><h2>工作人員登入</h2><button class="close" type="button" data-close="loginDialog">×</button></div><p class="dialog-sub">登入後才能查看公告、工作與年度合約；首次登入需先更改密碼。</p><div class="field"><label for="loginName">信箱或管理員帳號</label><input id="loginName" autocomplete="username" required></div><div class="field"><div class="field-label-row"><label for="loginPassword">密碼</label><button class="password-toggle" id="toggleLoginPassword" type="button" aria-controls="loginPassword" aria-pressed="false">顯示</button></div><input id="loginPassword" type="password" autocomplete="current-password" required></div><p class="error" id="loginError" role="alert"></p><button class="save" type="submit">登入</button></form></dialog>
   <dialog id="passwordDialog"><form class="dialog-body" id="passwordForm"><div class="dialog-head"><h2>更改密碼</h2><button class="close" type="button" data-close="passwordDialog">×</button></div><p class="dialog-sub">請設定至少 12 個字元的新密碼。</p><div class="field"><label for="newPassword">新密碼</label><input id="newPassword" type="password" minlength="12" autocomplete="new-password" required></div><div class="field"><label for="confirmPassword">再次輸入</label><input id="confirmPassword" type="password" minlength="12" autocomplete="new-password" required></div><p class="error" id="passwordError" role="alert"></p><button class="save" type="submit">儲存新密碼</button></form></dialog>
-  <dialog id="adminDialog"><div class="dialog-body"><div class="dialog-head"><h2>帳號管理</h2><button class="close" type="button" data-close="adminDialog">×</button></div><p class="dialog-sub">新增帳號後，使用初始密碼登入並立即更換。系統不會顯示任何人的密碼。</p><form id="newUserForm"><div class="field"><label for="newUserLogin">新增使用者信箱</label><input id="newUserLogin" type="email" required></div><div class="field"><label for="newUserJobTitle">職務</label><select id="newUserJobTitle" required><option value="">請選擇職務</option><option>物業經理</option><option>主委</option><option>副主委</option><option>監委</option><option>財委</option><option>機電委員</option><option>公關委員</option><option>環保委員</option><option>夜班人員</option><option>日班人員</option><option>清潔人員</option></select></div><p class="error" id="adminError" role="alert"></p><button class="save" type="submit">建立帳號</button></form><div id="userList" style="margin-top:18px"></div><h3 style="margin:24px 0 8px">登入與操作紀錄</h3><div id="auditList" style="max-height:240px;overflow:auto"></div></div></dialog>
-  <dialog id="contractDialog"><form class="dialog-body" id="contractForm"><div class="dialog-head"><h2 id="contractDialogTitle">新增年度合約</h2><button class="close" type="button" data-close="contractDialog">×</button></div><p class="dialog-sub">記錄合約續約日期；到提醒日會自動列入待處理工作；每次續約後請更新成下一年度日期。</p><div class="field"><label for="contractName">合約名稱 *</label><input id="contractName" maxlength="120" required placeholder="例如：電梯保養合約"></div><div class="field"><label for="contractVendor">廠商（選填）</label><input id="contractVendor" maxlength="120"></div><div class="field"><label for="contractRenewalDate">續約／到期日 *</label><input id="contractRenewalDate" type="date" required><p class="hint">系統會在前一個月的同日提醒；遇到較短月份會使用該月最後一天。</p></div><div class="field"><label for="contractDetails">備註</label><textarea id="contractDetails" maxlength="2000"></textarea></div><p class="error" id="contractError" role="alert"></p><button class="save" id="saveContractButton" type="submit">儲存合約</button></form></dialog>
+  <dialog id="adminDialog"><div class="dialog-body"><div class="dialog-head"><h2>帳號管理</h2><button class="close" type="button" data-close="adminDialog">×</button></div><button id="backupOpen" type="button" class="add">網站資料備份</button><p class="dialog-sub">尚未更改密碼的成員會顯示初始密碼；成員首次登入後必須自行更改。</p><form id="newUserForm"><div class="field"><label for="newUserLogin">新增使用者信箱</label><input id="newUserLogin" type="email" required></div><div class="field"><label for="newUserJobTitle">職務</label><select id="newUserJobTitle" required><option value="">請選擇職務</option><option>物業經理</option><option>主委</option><option>副主委</option><option>監委</option><option>財委</option><option>機電委員</option><option>公關委員</option><option>環保委員</option><option>夜班人員</option><option>日班人員</option><option>清潔人員</option></select></div><p class="error" id="adminError" role="alert"></p><button class="save" type="submit">建立帳號</button></form><div id="userList" style="margin-top:18px"></div><h3 style="margin:24px 0 8px">登入與操作紀錄</h3><div id="auditList" style="max-height:240px;overflow:auto"></div></div></dialog>
+  <dialog id="contractDialog"><form class="dialog-body" id="contractForm"><div class="dialog-head"><h2 id="contractDialogTitle">新增年度合約</h2><button class="close" type="button" data-close="contractDialog">×</button></div><p class="dialog-sub">提醒日起開啟公告欄，合約會列入未完成。</p><div class="field"><label for="contractName">合約名稱 *</label><input id="contractName" maxlength="120" required placeholder="例如：電梯保養合約"></div><div class="field"><label for="contractVendor">廠商（選填）</label><input id="contractVendor" maxlength="120"></div><div class="field"><label for="contractRenewalDate">續約／到期日 *</label><input id="contractRenewalDate" type="date" required></div><div class="field"><label for="noticeMode">提醒方式</label><select id="noticeMode"><option value="months">提前月份的 1 日</option><option value="custom">指定提醒日期</option></select></div><div class="field" id="monthsBox"><label for="contractNoticeMonthsBefore">提前幾個月告知 *</label><select id="contractNoticeMonthsBefore" required><option value="1" selected>1 個月前</option><option value="2">2 個月前</option><option value="3">3 個月前</option><option value="4">4 個月前</option><option value="5">5 個月前</option><option value="6">6 個月前</option><option value="7">7 個月前</option><option value="8">8 個月前</option><option value="9">9 個月前</option><option value="10">10 個月前</option><option value="11">11 個月前</option><option value="12">12 個月前</option></select></div><div class="field" id="customBox" hidden><label for="customNotice">指定提醒日期（不晚於到期日）</label><input type="date" id="customNotice"></div><p class="hint" id="noticeResult" aria-live="polite"></p><div class="field"><label for="contractDetails">備註</label><textarea id="contractDetails" maxlength="2000"></textarea></div><p class="error" id="contractError" role="alert"></p><button class="save" id="saveContractButton" type="submit">儲存合約</button></form></dialog>
   <dialog id="taskDialog">
     <form class="dialog-body" id="taskForm">
       <div class="dialog-head"><h2 id="dialogTitle">新增工作</h2><button class="close" id="closeDialog" type="button" aria-label="關閉">×</button></div>
       <p class="dialog-sub">填寫工作內容和預計完成時間。</p>
       <div class="field"><label for="taskTitle">工作事項 *</label><input id="taskTitle" name="title" maxlength="120" required placeholder="例如：確認公共區域燈具維修"></div>
+      <div class="field" id="frequencyField"><label for="workKind">工作類型</label><select id="workKind"><option value="once">不定期</option><option value="regular">定期</option></select><label id="periodLabel" for="frequency">重複週期</label><select id="frequency"><option value="daily">每日</option><option value="weekly">每週</option><option value="biweekly">每兩週</option><option value="triweekly">每三週</option><option value="monthly">每月</option><option value="bimonthly">每二月</option><option value="quarterly">每三個月</option></select></div>
+      <p class="hint" id="frequencyHint" hidden></p>
       <div class="field"><label for="taskDate">應完成日期 *</label><div class="date-time"><input id="taskDate" name="dueDate" type="date" required><input id="taskTime" name="dueTime" type="time" aria-label="應完成時間（選填）"></div><p class="hint">日期必填；沒有指定時間可留空。</p></div>
+      <div class="field"><label for="taskCategory">事項分類</label><select id="taskCategory"><option>未分類</option><option>財務</option><option>機電</option><option>弱電</option><option>其他</option></select></div>
+      <div class="field" id="customField" hidden><label for="customCategory">其他分類（選填）</label><input id="customCategory" maxlength="30" placeholder="例如：環境清潔"></div>
       <div class="field"><label for="taskDetails">備註</label><textarea id="taskDetails" name="details" maxlength="2000" placeholder="補充工作地點或處理方式"></textarea></div>
-      <div class="field"><label for="assignee">負責人</label><select id="assignee" name="assignee"><option value="">尚未指定</option><option>物業經理</option><option>主委</option><option>副主委</option><option>監委</option><option>財委</option><option>機電委員</option><option>公關委員</option><option>環保委員</option><option>夜班人員</option><option>日班人員</option><option>清潔人員</option></select><p class="hint">指定負責職務後會列為「處理中」；未指定則列為「待處理」。</p></div>
+      <div class="field"><label for="assignee">負責人</label><select id="assignee" name="assignee"><option value="">尚未指定</option><option>物業經理</option><option>主委</option><option>副主委</option><option>監委</option><option>財委</option><option>機電委員</option><option>公關委員</option><option>環保委員</option><option>夜班人員</option><option>日班人員</option><option>清潔人員</option></select><p class="hint">指派負責職務後，仍須由物業經理確認開始處理。</p></div>
       <p class="error" id="formError" role="alert"></p><button class="save" id="saveButton" type="submit">新增到公告欄</button>
     </form>
   </dialog>
   <script>
     (()=>{
+      const returnBar=document.getElementById('returnBar');
+      function syncReturnBar(){
+        returnBar.hidden=window.scrollY<100;
+      }
+      window.addEventListener('scroll',syncReturnBar,{passive:true});
+      window.addEventListener('pageshow',syncReturnBar);
+      document.getElementById('returnTop').onclick=()=>{
+        document.getElementById('pageTop').focus({preventScroll:true});
+        window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+      };
+      syncReturnBar();
       const API_BASE='https://sanyue-huajian-tasks.agreeableflora1.chatgpt.site';
-      const previewMode=location.protocol==='file:';
+      const previewMode=false;
       const $=s=>document.querySelector(s), board=$('#board'), dialog=$('#taskDialog'), form=$('#taskForm');
-      const columns=[{status:'open',title:'待處理／未指定',icon:'📌'},{status:'in_progress',title:'處理中／已指定',icon:'🛠️'},{status:'done',title:'已完成',icon:'✓'}];
-      let tasks=[],contracts=[],filter='all',editingId=null,editingContractId=null,loading=false,previewSeeded=false,currentUser=null;
-      const todayISO=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};
+      const columns=[{status:'open',title:'未完成',icon:'📌'},{status:'done',title:'已完成',icon:'✓'}];
+      let schedules=[],tasks=[],contracts=[],filter='all',editingId=null,editingContractId=null,loading=false,previewSeeded=false,currentUser=null;
+      const todayISO=()=>new Date(Date.now()+28800000).toISOString().slice(0,10);
       $('#today').textContent=new Intl.DateTimeFormat('zh-TW',{year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(new Date());
       function setSync(text,error=false){$('#syncText').textContent=text;$('#syncState').classList.toggle('error',error)}
-      async function api(path='',options={}){if(previewMode){const method=options.method||'GET',body=JSON.parse(options.body||'{}'),id=decodeURIComponent(path.slice(1));if(path==='/auth/login'){currentUser={id:'preview-user',login:body.login||'預覽使用者',role:body.login==='admin'?'admin':'member',jobTitle:'管理員',mustChangePassword:false};return{token:'preview-token',user:currentUser}}if(path==='/auth/me')return{user:currentUser};if(path==='/auth/logout'){currentUser=null;return{ok:true}}if(path==='/auth/change-password')return{ok:true,token:'preview-token'};if(path==='/contracts'&&method==='GET')return{contracts};if(path==='/contracts'&&method==='POST'){const c={id:'preview-contract-'+Date.now(),...body,noticeDate:body.renewalDate,reminderCreated:false};contracts.push(c);return c}if(path.startsWith('/contracts/')&&method==='PATCH'){const c=contracts.find(x=>x.id===id);Object.assign(c,body);return c}if(path.startsWith('/contracts/')&&method==='DELETE'){contracts=contracts.filter(x=>x.id!==id);return{ok:true}}if(path==='/admin/users'&&method==='GET')return{users:[{id:'preview-user',login:'user@example.com',role:'member',jobTitle:'機電委員',isActive:1,mustChangePassword:0,createdAt:Date.now(),lastLoginAt:Date.now()}]};if(path==='/admin/audit')return{changes:[{taskId:'preview-a',field:'assignee',oldValue:'',newValue:'機電委員',actor:'user@example.com',actorJobTitle:'機電委員',changeType:'task',changedAt:Date.now()}]};if(path==='/admin/users'&&method==='POST')return{id:'new-preview',login:body.login,role:'member',jobTitle:body.jobTitle};if(path.startsWith('/admin/users/')&&method==='PATCH')return{ok:true,jobTitle:body.jobTitle};if(/\/reset$/.test(path))return{ok:true};if(method==='POST'){const assignee=body.assignee||'',task={id:'preview-'+Date.now(),...body,assignee,status:assignee?'in_progress':'open',createdAt:Date.now(),updatedAt:Date.now()};tasks.unshift(task);return task}if(method==='PATCH'){const task=tasks.find(t=>t.id===id);if(!task)throw new Error('not_found');Object.assign(task,body);if(body.status!=='done')task.status=task.assignee?'in_progress':'open';task.updatedAt=Date.now();return task}if(method==='DELETE'){tasks=tasks.filter(t=>t.id!==id);return{ok:true}}return{tasks}}const token=sessionStorage.getItem('sanyueSession')||'';const headers={'content-type':'application/json',...(token?{authorization:'Bearer '+token}:{}),...(options.headers||{})};const response=await fetch(API_BASE+(path.startsWith('/auth/')||path.startsWith('/admin/')||path.startsWith('/contracts')?'/api'+path:'/api/tasks'+path),{...options,headers});const body=await response.json().catch(()=>({}));if(!response.ok)throw new Error(body.error||'連線失敗');return body}
-      function updateAuthUI(){const inUser=!!currentUser,canView=inUser&&!currentUser.mustChangePassword;$('#loginButton').hidden=inUser;$('#signedIn').hidden=!inUser;$('#signedIn').textContent=inUser?`已登入：${currentUser.login}`:'';$('#logoutButton').hidden=!inUser;$('#adminButton').hidden=!(inUser&&currentUser.role==='admin');$('#workStats').hidden=!canView;$('#contractsPanel').hidden=!canView;$('#taskTabs').hidden=!canView;$('#dateFilter').hidden=!canView;board.hidden=!canView;$('#publicNotice').hidden=!canView;$('#addButton').disabled=!!currentUser?.mustChangePassword;$('#addButton').textContent=inUser?'＋ 新增工作':'登入後新增工作';$('#addContractButton').textContent=inUser?'＋ 新增年度合約':'登入後新增合約';document.querySelectorAll('.card-actions .actions').forEach(el=>el.hidden=!inUser);document.querySelectorAll('.check').forEach(el=>el.disabled=!inUser);}
+      async function api(path='',options={}){if(previewMode){const method=options.method||'GET',body=JSON.parse(options.body||'{}'),id=decodeURIComponent(path.split("/").pop());if(path==='/auth/login'){currentUser={id:'preview-user',login:body.login||'預覽使用者',role:body.login==='admin'?'admin':'member',jobTitle:'管理員',mustChangePassword:false};return{token:'preview-token',user:currentUser}}if(path==='/auth/me')return{user:currentUser};if(path==='/auth/logout'){currentUser=null;return{ok:true}}if(path==='/auth/change-password')return{ok:true,token:'preview-token'};if(path==='/contracts'&&method==='GET')return{contracts};if(path==='/contracts'&&method==='POST'){const noticeMonthsBefore=Number(body.noticeMonthsBefore||1),c={id:'preview-contract-'+Date.now(),...body,noticeMonthsBefore,noticeDate:contractNoticeDate(body.renewalDate,noticeMonthsBefore,body.customNoticeDate),reminderCreated:false};contracts.push(c);return c}if(path.startsWith('/contracts/')&&method==='PATCH'){const c=contracts.find(x=>x.id===id);Object.assign(c,body);c.noticeMonthsBefore=Number(c.noticeMonthsBefore||1);c.noticeDate=contractNoticeDate(c.renewalDate,c.noticeMonthsBefore,c.customNoticeDate);return c}if(path.startsWith('/contracts/')&&method==='DELETE'){contracts=contracts.filter(x=>x.id!==id);return{ok:true}}if(path==='/admin/users'&&method==='GET')return{users:[{id:'preview-user',login:'user@example.com',role:'member',jobTitle:'機電委員',isActive:1,mustChangePassword:0,createdAt:Date.now(),lastLoginAt:Date.now()}]};if(path==='/admin/audit')return{changes:[{taskId:'preview-a',field:'assignee',oldValue:'',newValue:'機電委員',actor:'user@example.com',actorJobTitle:'機電委員',changeType:'task',changedAt:Date.now()}]};if(path==='/admin/users'&&method==='POST')return{id:'new-preview',login:body.login,role:'member',jobTitle:body.jobTitle};if(path.startsWith('/admin/users/')&&method==='PATCH')return{ok:true,jobTitle:body.jobTitle};if(/\/reset$/.test(path))return{ok:true};if(method==='POST'){const assignee=body.assignee||'',task={id:'preview-'+Date.now(),...body,...(body.frequency&&body.frequency!=='once'?{seriesId:'series-'+Date.now(),monthlyDay:Number(body.dueDate.slice(-2))}:{}),assignee,status:'open',createdAt:Date.now(),updatedAt:Date.now()};tasks.unshift(task);return task}if(method==='PATCH'){if(body.stopRecurring){
+          const root=tasks.find(t=>t.id===id)?.seriesId||id;
+          schedules=schedules.filter(x=>x.id!==root);
+          tasks.forEach(t=>{if(t.seriesId===root)t.monthlyDay=null});return {ok:true}
+        }const task=tasks.find(t=>t.id===id);if(!task)throw new Error('not_found');if(body.stopRecurring){task.monthlyDay=null;return task}Object.assign(task,body);if(body.status)task.completedAt=body.status==='done'?Date.now():null;task.updatedAt=Date.now();return task}if(method==='DELETE'){tasks=tasks.filter(t=>t.id!==id);return{ok:true}}return{tasks}}const token=sessionStorage.getItem('sanyueSession')||'';const headers={'content-type':'application/json',...(token?{authorization:'Bearer '+token}:{}),...(options.headers||{})};const response=await fetch(API_BASE+(path.startsWith('/auth/')||path.startsWith('/admin/')||path.startsWith('/contracts')?'/api'+path:'/api/tasks'+path),{...options,headers});const body=await response.json().catch(()=>({}));if(!response.ok)throw new Error(body.error||'連線失敗');return body}
+      const fp=$('#financePanel'),fm=$('#financeMonth'),fk=$('#financeKind'),ff=$('#financeFile'),fl=$('#financeList'),msg=$('#financeMessage'),upload=$('#financeUpload');
+      let financeVersion=0;
+      function financeAccess(visible){
+        const canUpload=visible&&(currentUser.role==='admin'||['財委','物業經理'].includes(currentUser.jobTitle));
+        fp.hidden=!(canUpload||(visible&&['主委','副主委','監委'].includes(currentUser.jobTitle)));
+        $('#uploadFold').hidden=$('#financeForm').hidden=!canUpload;
+        if(!canUpload)ff.value='';
+        $('#jumpFinance').hidden=fp.hidden;if(fp.hidden){
+          financeVersion++;fp.open=false;fl.replaceChildren();msg.textContent='';ff.value='';fm.value='';fk.value='payable';
+        }
+      }
+      function financePath(){return '/api/finance/'+fm.value+'/'+fk.value}
+      async function financeRequest(path,file){
+        if(previewMode)throw Error('預覽模式無法存取財報。');
+        const headers={authorization:'Bearer '+sessionStorage.getItem('sanyueSession')};
+        const response=await fetch(API_BASE+path,{headers,method:file?'POST':'GET',body:file});
+        if(!response.ok)throw Error(({400:'請檢查檔案格式、大小及名稱。',401:'請重新登入。',403:'此帳號無財報權限。',413:'檔案超過 10 MB。',503:'財報儲存空間尚未啟用。'})[response.status]||'操作失敗，請稍後重試。');
+        return response
+      }
+      async function listFinance(success=''){
+        const version=++financeVersion,path=financePath();
+        fl.replaceChildren();msg.textContent='';
+        if(!fp.open||fp.hidden)return;
+        if(!fm.value){msg.textContent='請選擇帳務月份。';return}
+        msg.textContent='讀取中…';
+        try{
+          const {files}=await (await financeRequest(path)).json();
+          if(version!==financeVersion)return;
+          msg.textContent=success+(files.length?'共 '+files.length+' 份檔案':'本月此類別尚無檔案。');
+          for(const f of files){
+            const row=make('div','financeRow'),btn=make('button','mini','下載');
+            row.append(make('span',null,f.name),make('small',null,new Date(f.uploaded).toLocaleString('zh-TW',{timeZone:'Asia/Taipei'})+' · '+Math.ceil(f.size/1024)+' KB'),btn);fl.append(row);
+            btn.onclick=async()=>{
+              try{
+                const blob=await (await financeRequest(path+'/'+f.id)).blob();
+                if(version!==financeVersion)return;
+                const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download=f.name;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),60000);
+              }catch(err){if(version===financeVersion)msg.textContent=err.message}
+            }
+          }
+        }catch(err){if(version===financeVersion)msg.textContent=err.message}
+      }
+      
+      $('#filtersBtn').onclick=()=>$('#filtersDialog').showModal();
+      const clearFinance=()=>{financeVersion++;fl.replaceChildren();ff.value='';$('#uploadFold').open=false};
+      fp.ontoggle=()=>{if(!fp.open){clearFinance();return}
+        if(fp.open&&!fm.value)fm.value=new Date(Date.now()+28800000).toISOString().slice(0,7);
+        listFinance()
+      };
+      fm.onchange=fk.onchange=()=>{ff.value='';listFinance()};
+      $('#financeForm').onsubmit=async e=>{
+        e.preventDefault();
+        if($('#financeForm').hidden||!fm.reportValidity())return;
+        const file=ff.files[0];
+        if(!file?.size||file.size>10485760){msg.textContent='請選擇非空白且不超過 10 MB 的檔案。';return}
+        const data=new FormData();data.append('file',file);
+        const version=++financeVersion;fl.replaceChildren();
+        fm.disabled=fk.disabled=ff.disabled=upload.disabled=true;msg.textContent='上傳中…';
+        try{
+          await financeRequest(financePath(),data);
+          if(version===financeVersion){ff.value='';await listFinance('已上傳。')}
+        }catch(err){if(version===financeVersion){await listFinance();if(version+1===financeVersion)msg.textContent=err.message}}
+        finally{fm.disabled=fk.disabled=ff.disabled=upload.disabled=false}
+      };
+      function updateAuthUI(){const inUser=!!currentUser,canView=inUser&&!currentUser.mustChangePassword;$('#loginButton').hidden=inUser;$('#signedIn').hidden=!inUser;$('#signedIn').textContent=inUser?`已登入：${currentUser.jobTitle||'未設定職務'}`:'';$('#logoutButton').hidden=!inUser;$('#adminButton').hidden=!(inUser&&currentUser.role==='admin');$('#totals').hidden=$('#duePanel').hidden=$('#tools').hidden=!canView;if(!canView){$('#dueRows').replaceChildren();for(const key of ['pendingTotal','doneTotal','renewTotal'])$('#'+key).textContent='—';renewOnly=false;}if(!canView){for(const d of document.querySelectorAll('dialog.sheet,#contractDialog,#taskDialog,#adminDialog'))if(d.open)d.close();}$('#fixedPanel').hidden=!canView;if(!canView){schedules=[];$('#fixedRows').replaceChildren();$('#fixedPanel').open=false}$('#contractListDialog').hidden=$('#contractsPanel').hidden=!canView;if(!canView)$('#contractListDialog').open=false;financeAccess(canView);$('#dateFilter').hidden=!canView;board.hidden=!canView;$('#publicNotice').hidden=!canView;addWork.disabled=!!currentUser?.mustChangePassword;addWork.textContent=inUser?'＋ 新增工作':'登入後新增工作';$('#addContractButton').textContent=inUser?'＋ 新增合約':'登入後新增合約';document.querySelectorAll('.card-actions .actions').forEach(el=>el.hidden=!inUser);document.querySelectorAll('.check').forEach(el=>el.disabled=!inUser);}
       function dueText(t){const d=new Date(t.dueDate+'T00:00:00');const date=new Intl.DateTimeFormat('zh-TW',{year:'numeric',month:'numeric',day:'numeric',weekday:'long'}).format(d);return `${date}${t.dueTime?'・'+t.dueTime:''}`}
       function make(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
-      function matchesDateRange(t){const start=$('#rangeStart').value,end=$('#rangeEnd').value;return (!start||t.dueDate>=start)&&(!end||t.dueDate<=end)}
+      function completedDate(t){return t.completedAt?new Date(Number(t.completedAt)+28800000).toISOString().slice(0,10):''}
+      function matchesDateRange(t){
+        const start=$('#rangeStart').value,end=$('#rangeEnd').value,actual=$('#dateBasis').value==='completed';
+        if(actual&&t.status!=='done')return true;
+        const date=actual?completedDate(t):t.dueDate;
+        return (!start&&!end)||!!date&&(!start||date>=start)&&(!end||date<=end);
+      }
+      function showWork(t){
+        $('#workName').textContent=t.title;
+        const body=$('#workData');
+        body.replaceChildren(card(t));
+        if(t.status==='done')body.prepend(make('p',null,'實際完成日：'+(completedDate(t)?contractDateText(completedDate(t)):'無紀錄')));
+        $('#workInfo').showModal()
+      }
+      function workRow(t){
+        const row=make('article','agreement'),info=make('button','agreementInfo');
+        const state=t.status==='done'?'已完成':t.status==='open'?'待確認':'處理中';
+        const due=contractDateText(t.dueDate)+(t.dueTime?' '+t.dueTime:'');
+        const freq=t.contractId?'合約提醒':t.seriesId?periods[frequencyOf(t)]+(t.monthlyDay?'':'（已停止）'):'不定期';
+        const actual=t.status==='done'?'　完成日：'+(completedDate(t)?contractDateText(completedDate(t)):'無紀錄'):'';
+        info.type='button';info.setAttribute('aria-haspopup','dialog');
+        info.append(make('strong',null,t.title+'－'+(t.assignee?'負責：'+t.assignee:'尚未指派')+'　應完成：'+due),make('span',null,[state,t.category||'未分類',freq].join(' · ')+actual));
+        info.onclick=()=>showWork(t);
+        const actions=make('div','agreementActions'),edit=make('button','mini','編輯'),remove=make('button','mini','刪除');
+        edit.onclick=()=>openEdit(t);remove.onclick=()=>deleteTask(t);
+        actions.append(edit,remove);row.append(info,actions);return row
+      }
+      function reveal(panel){
+        if(!panel||panel.hidden)return;
+        panel.open=true;
+        panel.querySelector('summary').focus({preventScroll:true});
+        panel.scrollIntoView({block:'start'});
+      }
+      $('#jumpFinance').onclick=()=>reveal(fp);
+      let renewOnly=false;
+      function showContracts(only){
+        renewOnly=only;renderContracts();reveal($('#contractListDialog'));
+      }
+      $('#jumpContracts').onclick=()=>showContracts(false);
+      $('#goRenew').onclick=()=>showContracts(true);
+      $('#goPending').onclick=()=>reveal(board.querySelector('[data-status="open"]'));
+      $('#goDone').onclick=()=>reveal(board.querySelector('[data-status="done"]'));
+      function dueNotice(){
+        const rows=$('#dueRows');
+        const list=tasks.filter(t=>t.status!=='done'&&daysUntil(t.dueDate)<=7)
+          .sort((a,b)=>(a.dueDate+(a.dueTime||'23:59')).localeCompare(b.dueDate+(b.dueTime||'23:59')));
+        rows.replaceChildren();
+        if(!list.length)rows.textContent='目前沒有逾期或即將到期的工作。';
+        for(const t of list){
+          const n=daysUntil(t.dueDate),btn=make('button');
+          btn.type='button';
+          btn.append(make('b',n<0?'expired':'',n<0?'逾期 '+(-n)+' 天':n===0?'今天到期':n===1?'明天到期':n+' 天後到期'),make('span',null,t.title),make('small',null,[t.dueDate,t.dueTime,t.assignee||'尚未指派','›'].filter(Boolean).join('  ')));
+          btn.onclick=()=>showWork(t);
+          rows.append(btn);
+        }
+      }
+      function nextDue(rule){
+        const today=todayISO();
+        if(rule.start>=today)return rule.start;
+        const step={daily:1,weekly:7,biweekly:14,triweekly:21}[rule.frequency];
+        if(step){
+          const delta=step*86400000;
+          return new Date(Date.parse(rule.start)+Math.ceil((Date.parse(today)-Date.parse(rule.start))/delta)*delta).toISOString().slice(0,10)
+        }
+        const [y,m,d]=rule.start.split('-').map(Number);
+        const increment={monthly:1,bimonthly:2,quarterly:3,yearly:12}[rule.frequency]||1;
+        for(let i=increment;;i+=increment){
+          const last=new Date(Date.UTC(y,m+i,0));
+          last.setUTCDate(Math.min(d,last.getUTCDate()));
+          const iso=last.toISOString().slice(0,10);
+          if(iso>=today)return iso
+        }
+      }
+      function renderSchedules(){
+        const rows=$('#fixedRows');
+        rows.replaceChildren();
+        $('#fixedCount').textContent=schedules.length;
+        if(!schedules.length)rows.append(make('p','hint','目前沒有啟用中的固定項目。'));
+        for(const rule of schedules.map(r=>({...r,next:nextDue(r)})).sort((a,b)=>a.next.localeCompare(b.next))){
+          const row=make('article','agreement'),info=make('div','agreementInfo');
+          const instances=tasks.filter(t=>t.seriesId===rule.id);
+          const pending=instances.filter(t=>t.status!=='done').length;
+          info.append(make('strong',null,rule.title+'　'+periods[rule.frequency]+' · '+(rule.assignee||'尚未指派')),
+            make('span',null,'下次期限 '+rule.next+'　未完成 '+pending+' 筆 · 已完成 '+(instances.length-pending)+' 筆'));
+          const stop=make('button','mini','停止重複');
+          stop.onclick=()=>{if(confirm('停止「'+rule.title+'」後續排程？已建立的各期工作會保留。'))update(rule.id,{stopRecurring:true})};
+          row.append(info,stop);rows.append(row)
+        }
+      }
+      const addWork=$('#addButton');
+      for(const button of [addWork,$('#newFixed'),$('#addContractButton')]){
+        button.addEventListener('click',event=>event.preventDefault());
+      }
+      $('#newFixed').onclick=()=>{openNew();$('#workKind').value='regular';$('#workKind').disabled=true;$('#frequency').value='monthly';frequencyUI();$('#dialogTitle').textContent='新增固定項目';$('#saveButton').textContent='建立固定項目及首期工作'};
+      let doneMode='recent',doneStart='',doneEnd='';
+      function recentStart(today){
+        const [y,m,d]=today.split('-').map(Number);
+        const last=new Date(Date.UTC(y,m-1,0));
+        last.setUTCDate(Math.min(d,last.getUTCDate()));
+        return last.toISOString().slice(0,10);
+      }
+      function applyDone(mode){
+        doneMode=mode;
+        render();
+        board.querySelector('[data-status="done"]').open=true;
+      }
+      $('#doneForm').onsubmit=e=>{
+        e.preventDefault();
+        doneStart=$('#doneFrom').value;doneEnd=$('#doneTo').value;
+        $('#doneDialog').close();applyDone('custom');
+      };
+      $('#doneFrom').oninput=()=>$('#doneTo').min=$('#doneFrom').value;
       function render(){
-        const start=$('#rangeStart').value,end=$('#rangeEnd').value,invalidRange=!!(start&&end&&start>end);$('#dateError').hidden=!invalidRange;$('#dateError').textContent=invalidRange?'開始日期不能晚於結束日期。':'';$('#rangeHint').textContent=start||end?'依所選日期範圍顯示（應完成日期）':'未選日期，顯示全部工作（依應完成日期）';
-        const dateTasks=invalidRange?[]:tasks.filter(matchesDateRange);
-        const open=dateTasks.filter(t=>t.status!=='done').length,progress=dateTasks.filter(t=>t.status==='in_progress').length,done=dateTasks.filter(t=>t.status==='done').length;
-        $('#openStat').textContent=open;$('#progressStat').textContent=progress;$('#doneStat').textContent=done;board.replaceChildren();
+        renderSchedules();
+        dueNotice();
+        const start=$('#rangeStart').value,end=$('#rangeEnd').value,invalidRange=!!(start&&end&&start>end);$('#dateError').hidden=!invalidRange;$('#dateError').textContent=invalidRange?'開始日期不能晚於結束日期。':'';const actual=$('#dateBasis').value==='completed';
+        $('#applyRange').disabled=invalidRange;
+        $('#rangeHint').textContent=actual?'套用後更新已完成區的日期範圍。':'應完成日只篩選未完成工作。已完成請用實際完成日。';
+        const group=$('#categoryFilter').value;
+        const endDate=doneMode==='recent'?todayISO():doneEnd;
+        const startDate=doneMode==='recent'?recentStart(endDate):doneStart;
+        const doneLabel={all:'全部',recent:'近一個月',custom:'自訂區間'}[doneMode];
+        $('#doneScope').textContent=doneLabel;
+        const dateTasks=tasks.filter(t=>(t.status==='done'?
+          (doneMode==='all'||(completedDate(t)&&(!startDate||completedDate(t)>=startDate)&&(!endDate||completedDate(t)<=endDate))):
+          (!invalidRange&&matchesDateRange(t)))&&(!frequencyFilterInput.value||frequencyFilterInput.value===frequencyOf(t))&&(!group||categoryGroup(t.category||'未分類')===group));
+        $('#filtersBtn').textContent=(actual||group||frequencyFilterInput.value||start||end)?'篩選中 · 調整':'篩選工作';
+        const expanded=new Set(Array.from(board.querySelectorAll('details[open]'),el=>el.dataset.key));
+        const initial=!board.querySelector('details');
+        board.replaceChildren();
         columns.forEach(col=>{
-          const colTasks=dateTasks.filter(t=>t.status===col.status&&(filter==='all'||(filter==='open'&&t.status!=='done')||(filter==='done'&&t.status==='done')));
-          const section=make('section','column');section.dataset.status=col.status;
-          const head=make('div','column-head');const title=make('div','column-title');title.append(make('span','column-dot'),document.createTextNode(col.title));head.append(title,make('span','count',String(colTasks.length)));
+          const colTasks=dateTasks.filter(t=>col.status==="done"?t.status==="done":t.status!=="done");
+          $(col.status==='done'?'#doneTotal':'#pendingTotal').textContent=colTasks.length;
+          const section=make('details','fold');section.dataset.key=col.status;section.open=initial?col.status==='open':expanded.has(col.status);section.dataset.status=col.status;
+          const head=make('summary','column-head');const title=make('div','column-title');title.append(make('span','column-dot'),document.createTextNode(col.title));head.append(title,make('span','count',String(colTasks.length)));
+          if(col.status==='open'){
+            addWork.hidden=false;
+            head.append(make('small','rowNote','定期工作自動列入固定項目'),addWork);
+          }
           const cards=make('div','cards');
+          if(col.status==='done'){
+            const choices=make('div','doneChoices');
+            for(const [mode,name] of [['all','全部'],['recent','近一個月'],['custom','區間']]){
+              const button=make('button',null,name);button.type='button';
+              button.setAttribute('aria-pressed',String(mode===doneMode));
+              button.onclick=e=>{
+                e.preventDefault();e.stopPropagation();
+                if(mode!=='custom'){applyDone(mode);return}
+                $('#doneFrom').value=doneStart||recentStart(todayISO());
+                $('#doneTo').value=doneEnd||todayISO();$('#doneTo').min=$('#doneFrom').value;
+                $('#doneDialog').showModal()
+              };
+              choices.append(button)
+            }
+            head.append(choices);
+            cards.append(make('div','doneCaption',doneMode==='all'?'全部完成日期（含無日期紀錄）':'實際完成日　'+(startDate||'不限')+' 至 '+(endDate||'不限')));
+          }
           if(!colTasks.length){const empty=make('div','empty');empty.append(make('div','empty-icon',col.status==='done'?'🌱':col.status==='in_progress'?'🧰':'🍃'),make('div',null,filter==='done'&&col.status!=='done'?'':'目前沒有工作'));cards.append(empty)}
-          colTasks.forEach(t=>cards.append(card(t)));
+          if(col.status==='open')colTasks.sort((a,b)=>(a.dueDate+(a.dueTime||'23:59')).localeCompare(b.dueDate+(b.dueTime||'23:59')));
+          if(col.status==='done')colTasks.sort((a,b)=>(b.completedAt||0)-(a.completedAt||0));
+          colTasks.forEach(t=>cards.append(workRow(t)));
           section.append(head,cards);board.append(section)
         });updateAuthUI();
       }
       function card(t){
         const late=t.status!=='done'&&t.dueDate<todayISO(),dueToday=t.status!=='done'&&t.dueDate===todayISO();
         const article=make('article','card'+(t.status==='done'?' done':'')+(late?' overdue':''));
-        const top=make('div','card-top'),check=make('input','check');check.type='checkbox';check.checked=t.status==='done';check.setAttribute('aria-label',`${check.checked?'取消完成':'標記完成'}：${t.title}`);check.addEventListener('change',()=>update(t.id,{status:check.checked?'done':(t.assignee?'in_progress':'open')}));
-        top.append(check,make('div','title',t.title));article.append(top);
+        const top=make('div','card-top'),check=make('input','check');check.type='checkbox';check.checked=t.status==='done';check.setAttribute('aria-label',`${check.checked?'取消完成':'標記完成'}：${t.title}`);check.addEventListener('change',()=>update(t.id,{status:check.checked?'done':'open'}));
+        const completion=make('label','title',t.status==='done'?' 已完成（取消勾選可重開）':' 標記完成');completion.prepend(check);
+        if(t.status!=='open')top.append(completion);
+        else if(currentUser?.jobTitle==='物業經理'){
+          const accept=make('button','add','確認開始處理');
+          accept.type='button';
+          accept.onclick=async()=>{accept.disabled=true;try{await update(t.id,{status:'in_progress'})}finally{accept.disabled=false}};
+          top.append(accept)
+        }else top.append(make('span','hint','等待物業經理確認'));
+        article.append(top);
         if(t.details)article.append(make('div','card-detail',t.details));
-        const meta=make('div','meta');meta.append(make('span','due','應完成 '+dueText(t)));if(late)meta.append(make('span','badge late','已逾期'));else if(dueToday)meta.append(make('span','badge today','今天到期'));meta.append(make('span','badge',t.assignee?'負責：'+t.assignee:'尚未指定負責人'));if(t.status==='done'&&t.completedBy)meta.append(make('span','badge','完成勾選：'+(t.completedByJobTitle?t.completedByJobTitle+' · ':'')+t.completedBy));article.append(meta);
-        const actions=make('div','card-actions'),status=make('span','badge',t.status==='done'?'已完成':t.assignee?'處理中':'待處理');
-        const buttons=make('div','actions'),edit=make('button','mini','編輯'),remove=make('button','mini','刪除');edit.type=remove.type='button';edit.addEventListener('click',()=>openEdit(t));remove.addEventListener('click',()=>deleteTask(t));buttons.append(edit,remove);actions.append(status,buttons);article.append(actions);return article
+        const meta=make('div','meta');meta.append(make('span','badge',t.contractId?'合約提醒':t.seriesId?(periods[frequencyOf(t)]+(t.monthlyDay?'':'（已停止）')):'不定期'));meta.append(make('span','badge',t.category||'未分類'));meta.append(make('span','due','應完成 '+dueText(t)));if(late)meta.append(make('span','badge late','已逾期'));else if(dueToday)meta.append(make('span','badge today','今天到期'));meta.append(make('span','badge',t.assignee?'負責：'+t.assignee:'尚未指定負責人'));if(t.status==='done'&&t.completedBy)meta.append(make('span','badge','完成勾選：'+(t.completedByJobTitle?t.completedByJobTitle+' · ':'')+t.completedBy));article.append(meta);
+        const actions=make('div','card-actions'),status=make('span','badge',t.status==='done'?'已完成':t.status==='in_progress'?'處理中':'待確認');
+        const buttons=make('div','actions'),edit=make('button','mini','編輯'),remove=make('button','mini','刪除');edit.type=remove.type='button';edit.addEventListener('click',()=>openEdit(t));remove.addEventListener('click',()=>deleteTask(t));buttons.append(edit,remove);
+        if(t.monthlyDay){
+          const stop=make('button','mini','停止重複建立');
+          stop.type='button';
+          stop.addEventListener('click',()=>{if(confirm('停止「'+t.title+'」往後的固定安排？已建立的工作與完成紀錄都會保留。'))update(t.id,{stopRecurring:true})});
+          buttons.append(stop);
+          remove.textContent='刪除本期';
+        }
+        actions.append(status,buttons);article.append(actions);return article
       }
-      async function refresh(){if(!currentUser&&!previewMode){updateAuthUI();setSync('請登入查看公告');return}if(currentUser?.mustChangePassword&&!previewMode){updateAuthUI();return}if(previewMode){if(!previewSeeded){const offsetDate=(days)=>{const d=new Date();d.setDate(d.getDate()+days);d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};tasks=[{id:'preview-a',title:'檢查中庭照明設備',details:'確認故障燈具位置，安排後續維修。',dueDate:offsetDate(0),dueTime:'17:00',assignee:'機電委員',status:'in_progress'},{id:'preview-b',title:'整理公共區域公告',details:'更新一樓大廳公告欄內容。',dueDate:offsetDate(1),dueTime:'',assignee:'',status:'open'},{id:'preview-c',title:'完成地下室排水溝清理',details:'',dueDate:offsetDate(-1),dueTime:'',assignee:'清潔人員',status:'done',completedBy:'user@example.com',completedByJobTitle:'清潔人員'}];previewSeeded=true}render();setSync('互動預覽・資料不會儲存');return}if(loading)return;loading=true;setSync('同步中…');try{const [data,contractData]=await Promise.all([api(),api('/contracts')]);tasks=Array.isArray(data.tasks)?data.tasks:[];contracts=Array.isArray(contractData.contracts)?contractData.contracts:[];render();renderContracts();setSync('已同步・共用公告')}catch(error){if(error?.message==='login_required'||error?.message==='password_change_required'){sessionStorage.removeItem('sanyueSession');currentUser=null;tasks=[];contracts=[];updateAuthUI();setSync('請登入查看公告');if(!previewMode&&!$('#loginDialog').open)$('#loginDialog').showModal()}else{setSync('暫時無法連線，請重試',true);if(!tasks.length)board.replaceChildren(make('div','loading','連線資料庫失敗，請確認網路後重試。'))}}finally{loading=false}}
-      function contractDateText(value){const d=new Date(value+'T00:00:00');return new Intl.DateTimeFormat('zh-TW',{year:'numeric',month:'numeric',day:'numeric',weekday:'long'}).format(d)}
-      function daysUntil(date){const a=new Date(todayISO()+'T00:00:00Z'),b=new Date(date+'T00:00:00Z');return Math.round((b-a)/86400000)}
-      function renderContracts(){const list=$('#contractsList');list.replaceChildren();if(!contracts.length){list.append(make('div','contract-empty','目前沒有登記年度合約。'));return}contracts.forEach(c=>{const card=make('article','contract-card'),title=make('div','contract-title',c.name),meta=make('div','contract-meta');meta.append(make('span',null,'續約／到期：'+contractDateText(c.renewalDate)));if(c.vendor)meta.append(make('span',null,'廠商：'+c.vendor));const remaining=daysUntil(c.noticeDate);if(c.reminderCreated)meta.append(make('span','badge late','已列入待處理'));else if(c.reminderDone)meta.append(make('span','badge today','本次已完成，請更新下次續約日'));else meta.append(make('span',remaining<=0?'badge today':'badge',remaining<=0?'即將建立提醒':'提醒日：'+contractDateText(c.noticeDate)));card.append(title,meta);if(c.details)card.append(make('div','card-detail',c.details));if(currentUser){const actions=make('div','contract-actions'),edit=make('button','mini','編輯／更新續約日'),remove=make('button','mini','刪除合約');edit.type=remove.type='button';edit.addEventListener('click',()=>openContractEdit(c));remove.addEventListener('click',()=>deleteContract(c));actions.append(edit,remove);card.append(actions)}list.append(card)})}
-      function openContractNew(){editingContractId=null;$('#contractForm').reset();$('#contractDialogTitle').textContent='新增年度合約';$('#saveContractButton').textContent='儲存合約';$('#contractError').textContent='';$('#contractDialog').showModal();$('#contractName').focus()}
-      function openContractEdit(c){editingContractId=c.id;$('#contractDialogTitle').textContent='更新年度合約／續約日';$('#saveContractButton').textContent='儲存變更';$('#contractName').value=c.name;$('#contractVendor').value=c.vendor||'';$('#contractRenewalDate').value=c.renewalDate;$('#contractDetails').value=c.details||'';$('#contractError').textContent='';$('#contractDialog').showModal();$('#contractName').focus()}
+      async function refresh(){if(!currentUser&&!previewMode){updateAuthUI();setSync('請登入查看公告');return}if(currentUser?.mustChangePassword&&!previewMode){updateAuthUI();return}if(previewMode){if(!previewSeeded){const offsetDate=(days)=>{const d=new Date();d.setDate(d.getDate()+days);d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,10)};tasks=[{id:'preview-a',title:'檢查中庭照明設備',details:'確認故障燈具位置，安排後續維修。',dueDate:offsetDate(0),dueTime:'17:00',assignee:'機電委員',status:'in_progress'},{id:'preview-b',title:'整理公共區域公告',details:'更新一樓大廳公告欄內容。',dueDate:offsetDate(1),dueTime:'',assignee:'',status:'open'},{id:'preview-c',title:'完成地下室排水溝清理',details:'',dueDate:offsetDate(-1),dueTime:'',assignee:'清潔人員',status:'done',completedAt:Date.now()-86400000,completedBy:'user@example.com',completedByJobTitle:'清潔人員'}];previewSeeded=true}for(const t of tasks)if(t.seriesId&&t.monthlyDay&&!schedules.some(x=>x.id===t.seriesId))schedules.push({...t,id:t.seriesId,frequency:t.frequency||'monthly',start:t.dueDate});render();renderContracts();setSync('互動預覽・資料不會儲存');return}if(loading)return;loading=true;setSync('同步中…');try{const data=await api(),contractData=await api('/contracts');schedules=data.schedules||[];tasks=Array.isArray(data.tasks)?data.tasks:[];contracts=Array.isArray(contractData.contracts)?contractData.contracts:[];render();renderContracts();setSync('已同步・共用公告')}catch(error){if(error?.message==='login_required'||error?.message==='password_change_required'){sessionStorage.removeItem('sanyueSession');currentUser=null;tasks=[];contracts=[];updateAuthUI();setSync('請登入查看公告');if(!previewMode&&!$('#loginDialog').open)$('#loginDialog').showModal()}else{setSync('暫時無法連線，請重試',true);if(!tasks.length)board.replaceChildren(make('div','loading','連線資料庫失敗，請確認網路後重試。'))}}finally{loading=false}}
+function contractNoticeDate(value,monthsBefore=1,custom=null){
+  if(custom)return custom;
+  const [year,month]=value.split('-').map(Number);
+  return new Date(Date.UTC(year,month-1-monthsBefore,1)).toISOString().slice(0,10);
+}
+      function contractDateText(value){
+        const d=new Date(value+'T00:00:00Z');
+        return d.getUTCFullYear()+'年'+(d.getUTCMonth()+1)+'月'+d.getUTCDate()+'日 星期'+'日一二三四五六'[d.getUTCDay()]
+      }
+      function daysUntil(date){return Math.round((Date.parse(date)-Date.parse(todayISO()))/86400000)}
+      function renderContracts(){
+        const today=todayISO();
+        const due=contracts.filter(c=>!c.reminderDone&&contractNoticeDate(c.renewalDate,c.noticeMonthsBefore||1,c.customNoticeDate)<=today);
+        const visibleContracts=renewOnly?due:contracts;
+        $('#renewTotal').textContent=due.length;
+        $('#contractCount').textContent=visibleContracts.length;
+        const list=$('#contractsList');
+        list.replaceChildren();
+        if(renewOnly){
+          const reset=make('button','mini','近期需續約 · 顯示全部合約');
+          reset.onclick=()=>showContracts(false);list.append(reset)
+        }
+        if(!visibleContracts.length)list.append(make('div','contract-empty',renewOnly?'目前沒有已到提醒日且尚未完成的合約。':'目前沒有登記年度合約。'));
+        visibleContracts.forEach(c=>{
+          const row=make('article','agreement'),info=make('button','agreementInfo');
+          const heading=c.name+(c.vendor?'－廠商：'+c.vendor:'');
+          const expiry='續約／到期：'+contractDateText(c.renewalDate);
+          const months=c.noticeMonthsBefore||1;
+          const notice=(c.customNoticeDate?'指定提醒日：':'提前'+months+'個月提醒日：')+contractDateText(contractNoticeDate(c.renewalDate,months,c.customNoticeDate));
+          info.type='button';
+          info.setAttribute('aria-haspopup','dialog');
+          info.append(make('strong',null,heading+'　'+expiry),make('span',null,notice));
+          const edit=make('button','mini','編輯'),remove=make('button','mini','刪除');
+          edit.type=remove.type='button';
+          edit.onclick=()=>openContractEdit(c);
+          remove.onclick=()=>deleteContract(c);
+          const actions=make('div','agreementActions');
+          actions.append(edit,remove);
+          info.onclick=()=>{
+            $('#agreementName').textContent=heading;
+            const status=c.reminderDone?'本次已完成':c.reminderCreated?'已建立續約待辦':'尚未建立待辦';
+            $('#agreementBody').textContent=[expiry,notice,status,c.details||'無備註'].join('\n');
+            $('#agreementEdit').onclick=()=>{$('#agreementDialog').close();openContractEdit(c)};
+            $('#agreementDialog').showModal();
+          };
+          row.append(info,actions);list.append(row);
+        })
+      }
+      function noticeUI(){
+        const custom=$('#noticeMode').value==='custom',due=$('#contractRenewalDate').value,input=$('#customNotice');
+        $('#monthsBox').hidden=custom;$('#customBox').hidden=!custom;
+        input.disabled=!custom;input.required=custom;input.max=due;
+        const date=custom?input.value:due&&contractNoticeDate(due,Number($('#contractNoticeMonthsBefore').value));
+        $('#noticeResult').textContent=date?'列入未完成：'+contractDateText(date):'';
+      }
+      for(const key of ['noticeMode','contractRenewalDate','contractNoticeMonthsBefore','customNotice'])$('#'+key).addEventListener('input',noticeUI);
+      function openContractNew(){editingContractId=null;$('#contractForm').reset();$('#customNotice').value='';noticeUI();$('#contractDialogTitle').textContent='新增年度合約';$('#saveContractButton').textContent='儲存合約';$('#contractError').textContent='';$('#contractDialog').showModal();$('#contractName').focus()}
+      function openContractEdit(c){editingContractId=c.id;$('#contractDialogTitle').textContent='更新年度合約／續約日';$('#saveContractButton').textContent='儲存變更';$('#contractName').value=c.name;$('#contractVendor').value=c.vendor||'';$('#contractRenewalDate').value=c.renewalDate;$('#contractNoticeMonthsBefore').value=String(c.noticeMonthsBefore||1);$('#noticeMode').value=c.customNoticeDate?'custom':'months';$('#customNotice').value=c.customNoticeDate||'';noticeUI();$('#contractDetails').value=c.details||'';$('#contractError').textContent='';$('#contractDialog').showModal();$('#contractName').focus()}
       async function deleteContract(c){if(!confirm(`確定刪除「${c.name}」合約管制？未完成的續約提醒也會從公告欄移除，稽核紀錄保留。`))return;try{await api('/contracts/'+encodeURIComponent(c.id),{method:'DELETE'});await refresh()}catch{alert('刪除合約失敗，請重試。')}}
-      function openNew(){editingId=null;form.reset();$('#dialogTitle').textContent='新增工作';$('#saveButton').textContent='新增到公告欄';$('#formError').textContent='';dialog.showModal();$('#taskTitle').focus()}
-      function openEdit(t){editingId=t.id;$('#dialogTitle').textContent='編輯工作';$('#saveButton').textContent='儲存修改';$('#taskTitle').value=t.title;$('#taskDate').value=t.dueDate;$('#taskTime').value=t.dueTime||'';$('#taskDetails').value=t.details||'';$('#assignee').value=t.assignee||'';$('#formError').textContent='';dialog.showModal();$('#taskTitle').focus()}
-      async function update(id,values){setSync('儲存中…');try{await api('/'+encodeURIComponent(id),{method:'PATCH',body:JSON.stringify(values)});await refresh()}catch{setSync('儲存失敗，請重試',true);await refresh()}}
-      async function deleteTask(t){if(!confirm(`確定刪除「${t.title}」？此工作會從公告欄移除，管理稽核紀錄仍會保留。`))return;try{await api('/'+encodeURIComponent(t.id),{method:'DELETE'});await refresh()}catch{setSync('刪除失敗，請重試',true)}}
-      $('#contractForm').addEventListener('submit',async e=>{e.preventDefault();$('#contractError').textContent='';const body={name:$('#contractName').value.trim(),vendor:$('#contractVendor').value.trim(),renewalDate:$('#contractRenewalDate').value,details:$('#contractDetails').value.trim()};$('#saveContractButton').disabled=true;try{const path=editingContractId?'/contracts/'+encodeURIComponent(editingContractId):'/contracts';await api(path,{method:editingContractId?'PATCH':'POST',body:JSON.stringify(body)});$('#contractDialog').close();await refresh()}catch{$('#contractError').textContent='目前無法儲存合約，請檢查資料後重試。'}finally{$('#saveContractButton').disabled=false}});
+      function categoryGroup(value){
+        return ['財務','機電','弱電','未分類'].includes(value) ? value : '其他'
+      }
+      function setCategory(value='未分類'){
+        const group=categoryGroup(value);
+        $('#taskCategory').value=group;
+        $('#customField').hidden=group!=='其他';
+        $('#customCategory').value=group==='其他'&&value!=='其他'?value:''
+      }
+      $('#taskCategory').addEventListener('change',()=>{$('#customField').hidden=$('#taskCategory').value!=='其他'});
+      const frequencyFilterInput=$('#frequencyFilter');
+      const periods={daily:'每日',weekly:'每週',biweekly:'每兩週',triweekly:'每三週',monthly:'每月',bimonthly:'每二月',quarterly:'每三個月',yearly:'每年'};
+      const frequencyOf=t=>t.contractId?'contract':t.seriesId?(t.frequency||'monthly'):'once';
+      frequencyFilterInput.addEventListener('change',render);
+      function frequencyUI(t){
+        $('#frequencyField').hidden=!!t;
+        const hint=$('#frequencyHint');
+        const regular=$('#workKind').value==='regular';
+        $('#periodLabel').hidden=$('#frequency').hidden=!regular;
+        const period=regular?$('#frequency').value:'once';
+        const note={daily:'每天',weekly:'每 7 天',biweekly:'每 14 天',triweekly:'每 21 天',monthly:'每月同日，短月取月底',bimonthly:'每隔 2 個月同日，短月取月底',quarterly:'每隔 3 個月同日，短月取月底',yearly:'每年同月同日，閏日遇平年取 2 月 28 日'};
+        hint.textContent=t?(t.seriesId?'這次編輯只修改本期工作。':''):note[period]?'自動列入固定項目，以首次應完成日期為準，'+note[period]+'。開啟公告欄時補列各期工作。':'';
+        hint.hidden=!hint.textContent;
+      }
+      $('#workKind').addEventListener('change',()=>frequencyUI());
+      $('#frequency').addEventListener('change',()=>frequencyUI());
+      $('#categoryFilter').addEventListener('change',render);
+      function openNew(){editingId=null;$('#workKind').disabled=false;form.reset();$('#frequency').value='weekly';frequencyUI();setCategory();$('#dialogTitle').textContent='新增工作';$('#saveButton').textContent='新增到公告欄';$('#formError').textContent='';dialog.showModal();$('#taskTitle').focus()}
+      function openEdit(t){if($('#workInfo').open)$('#workInfo').close();editingId=t.id;frequencyUI(t);setCategory(t.category);$('#dialogTitle').textContent='編輯工作';$('#saveButton').textContent='儲存修改';$('#taskTitle').value=t.title;$('#taskDate').value=t.dueDate;$('#taskTime').value=t.dueTime||'';$('#taskDetails').value=t.details||'';$('#assignee').value=t.assignee||'';$('#formError').textContent='';dialog.showModal();$('#taskTitle').focus()}
+      async function update(id,values){if($('#workInfo').open)$('#workInfo').close();setSync('儲存中…');try{await api('/'+encodeURIComponent(id),{method:'PATCH',body:JSON.stringify(values)});await refresh()}catch{setSync('儲存失敗，請重試',true);await refresh()}}
+      async function deleteTask(t){if($('#workInfo').open)$('#workInfo').close();if(!confirm(t.monthlyDay?'只刪除本期工作，之後仍會依週期建立。確定刪除？':`確定刪除「${t.title}」？此工作會從公告欄移除，管理稽核紀錄仍會保留。`))return;try{await api('/'+encodeURIComponent(t.id),{method:'DELETE'});await refresh()}catch{setSync('刪除失敗，請重試',true)}}
+      $('#contractForm').addEventListener('submit',async e=>{e.preventDefault();$('#contractError').textContent='';const body={name:$('#contractName').value.trim(),vendor:$('#contractVendor').value.trim(),renewalDate:$('#contractRenewalDate').value,customNoticeDate:$('#noticeMode').value==='custom'?$('#customNotice').value:null,noticeMonthsBefore:Number($('#contractNoticeMonthsBefore').value),details:$('#contractDetails').value.trim()};$('#saveContractButton').disabled=true;try{const path=editingContractId?'/contracts/'+encodeURIComponent(editingContractId):'/contracts';await api(path,{method:editingContractId?'PATCH':'POST',body:JSON.stringify(body)});$('#contractDialog').close();await refresh()}catch{$('#contractError').textContent='目前無法儲存合約，請檢查資料後重試。'}finally{$('#saveContractButton').disabled=false}});
       $('#closeDialog').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
-      form.addEventListener('submit',async e=>{e.preventDefault();$('#formError').textContent='';const body={title:$('#taskTitle').value.trim(),dueDate:$('#taskDate').value,dueTime:$('#taskTime').value,details:$('#taskDetails').value.trim(),assignee:$('#assignee').value};$('#saveButton').disabled=true;$('#saveButton').textContent='儲存中…';try{if(editingId)await api('/'+encodeURIComponent(editingId),{method:'PATCH',body:JSON.stringify(body)});else await api('',{method:'POST',body:JSON.stringify(body)});dialog.close();await refresh()}catch{$('#formError').textContent='目前無法儲存，請確認連線後再試。'}finally{$('#saveButton').disabled=false;$('#saveButton').textContent=editingId?'儲存修改':'新增到公告欄'}});
+      form.addEventListener('submit',async e=>{e.preventDefault();$('#formError').textContent='';const category=$('#taskCategory').value;const body={...(!editingId?{frequency:$('#workKind').value==='regular'?$('#frequency').value:'once'}:{}),category:category==='其他'?($('#customCategory').value.trim()||'其他'):category,title:$('#taskTitle').value.trim(),dueDate:$('#taskDate').value,dueTime:$('#taskTime').value,details:$('#taskDetails').value.trim(),assignee:$('#assignee').value};$('#saveButton').disabled=true;$('#saveButton').textContent='儲存中…';try{if(editingId)await api('/'+encodeURIComponent(editingId),{method:'PATCH',body:JSON.stringify(body)});else await api('',{method:'POST',body:JSON.stringify(body)});dialog.close();await refresh()}catch{$('#formError').textContent='目前無法儲存，請確認連線後再試。'}finally{$('#saveButton').disabled=false;$('#saveButton').textContent=editingId?'儲存修改':'新增到公告欄'}});
       document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{filter=btn.dataset.filter;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===btn));render()}));
-      $('#rangeStart').addEventListener('change',render);$('#rangeEnd').addEventListener('change',render);$('#clearRange').addEventListener('click',()=>{$('#rangeStart').value='';$('#rangeEnd').value='';render()});
+      $('#dateBasis').onchange=render;$('#applyRange').onclick=()=>{if($('#dateBasis').value==='completed'){
+          doneStart=$('#rangeStart').value;doneEnd=$('#rangeEnd').value;
+          doneMode=$('#rangeStart').value||$('#rangeEnd').value?'custom':'all';
+          $('#dateBasis').value='due';$('#rangeStart').value='';$('#rangeEnd').value='';
+          applyDone(doneMode);return
+        }for(const el of board.querySelectorAll('.fold'))el.open=$('#dateBasis').value!=='completed'||el.dataset.status==='done'};$('#rangeStart').addEventListener('change',render);$('#rangeEnd').addEventListener('change',render);$('#clearRange').addEventListener('click',()=>{$('#dateBasis').value='due';$('#rangeStart').value='';$('#rangeEnd').value='';render()});
       const showError=(id,msg)=>$(id).textContent=msg;
       $('#loginButton').addEventListener('click',()=>$('#loginDialog').showModal());
       document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>$('#'+b.dataset.close).close()));
@@ -127,7 +530,143 @@
       $('#loginForm').addEventListener('submit',async e=>{e.preventDefault();showError('#loginError','');try{const result=await api('/auth/login',{method:'POST',body:JSON.stringify({login:$('#loginName').value,password:$('#loginPassword').value})});if(!previewMode)sessionStorage.setItem('sanyueSession',result.token);currentUser=result.user;$('#loginDialog').close();updateAuthUI();if(currentUser.mustChangePassword)$('#passwordDialog').showModal();await refresh()}catch(error){const message=error?.message==='invalid_credentials'?'帳號或密碼不正確，請核對後再試。':error?.message==='too_many_attempts'?'登入嘗試次數過多，請稍後再試。':'目前無法連線，請確認網路後再試。';showError('#loginError',message)}});
       $('#passwordForm').addEventListener('submit',async e=>{e.preventDefault();showError('#passwordError','');const a=$('#newPassword').value,b=$('#confirmPassword').value;if(a!==b){showError('#passwordError','兩次輸入的密碼不一致。');return}try{const result=await api('/auth/change-password',{method:'POST',body:JSON.stringify({password:a})});if(!previewMode)sessionStorage.setItem('sanyueSession',result.token);currentUser.mustChangePassword=false;$('#passwordDialog').close();updateAuthUI();await refresh()}catch{showError('#passwordError','密碼至少 12 個字元，請確認後再試。')}});
       $('#logoutButton').addEventListener('click',async()=>{try{await api('/auth/logout',{method:'POST'})}catch{}sessionStorage.removeItem('sanyueSession');currentUser=null;tasks=[];contracts=[];updateAuthUI();render();renderContracts();$('#loginDialog').showModal()});
-      async function loadAdmin(){const [u,a]=await Promise.all([api('/admin/users'),api('/admin/audit')]);const users=$('#userList'),audit=$('#auditList');users.replaceChildren();u.users.forEach(x=>{const row=make('div');row.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px';const info=make('div',null,`${x.login} · ${x.isActive?'啟用':'停用'}${x.mustChangePassword?' · 尚未更改初始密碼':''}`);info.style.cssText='min-width:140px;overflow-wrap:anywhere';const controls=make('div');controls.style.cssText='display:flex;align-items:center;gap:6px;flex-wrap:wrap';const select=make('select');select.setAttribute('aria-label',`${x.login} 的職務`);[['未設定','未設定'],['物業經理','物業經理'],['主委','主委'],['副主委','副主委'],['監委','監委'],['財委','財委'],['機電委員','機電委員'],['公關委員','公關委員'],['環保委員','環保委員'],['夜班人員','夜班人員'],['日班人員','日班人員'],['清潔人員','清潔人員'],['管理員','管理員']].forEach(([v,l])=>{const o=make('option',null,l);o.value=v;select.append(o)});select.value=x.jobTitle||'未設定';const save=make('button','mini','更新職務');save.type='button';save.addEventListener('click',async()=>{try{await api(`/admin/users/${x.id}`,{method:'PATCH',body:JSON.stringify({jobTitle:select.value})});await loadAdmin()}catch{alert('更新職務失敗，請重試。')}});controls.append(select,save);if(x.role!=='admin'){const reset=make('button','mini','重設初始密碼');reset.type='button';reset.addEventListener('click',async()=>{if(confirm(`將 ${x.login} 的密碼重設為初始密碼？`)){await api(`/admin/users/${x.id}/reset`,{method:'POST'});await loadAdmin()}});controls.append(reset)}row.append(info,controls);users.append(row)});audit.replaceChildren();a.changes.forEach(x=>{const time=new Date(x.changedAt).toLocaleString('zh-TW'),who=`${x.actorJobTitle||'未設定職務'} · ${x.actor}`;const action=x.changeType==='activity'?x.field:(x.changeType==='account'?'帳號職務變更':x.field==='deleted'?'刪除工作':x.field==='status'&&x.newValue==='done'?'勾選完成':'工作欄位變更');const detail=x.changeType==='activity'?(x.details||x.newValue||''):`${x.field}${x.field==='status'&&x.newValue==='done'?'（完成）':''}：${x.oldValue||'（空）'} → ${x.newValue||'（空）'}`;audit.append(make('div',null,`${time} · ${who} · ${action}${x.target?'「'+x.target+'」':''}${detail?'：'+detail:''}`))})}
+      async function loadAdmin(){const [u,a]=await Promise.all([api('/admin/users'),api('/admin/audit')]);const users=$('#userList'),audit=$('#auditList');users.replaceChildren();u.users.forEach(x=>{const row=make('div');row.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px';const info=make('div',null,`${x.login} · ${x.isActive?'啟用':'停用'}${x.mustChangePassword?` · 尚未更改初始密碼：${x.initialPassword||'未設定'}`:' · 已設定自己的密碼'}`);info.style.cssText='min-width:140px;overflow-wrap:anywhere';const controls=make('div');controls.style.cssText='display:flex;align-items:center;gap:6px;flex-wrap:wrap';const select=make('select');select.setAttribute('aria-label',`${x.login} 的職務`);[['未設定','未設定'],['物業經理','物業經理'],['主委','主委'],['副主委','副主委'],['監委','監委'],['財委','財委'],['機電委員','機電委員'],['公關委員','公關委員'],['環保委員','環保委員'],['夜班人員','夜班人員'],['日班人員','日班人員'],['清潔人員','清潔人員'],['管理員','管理員']].forEach(([v,l])=>{const o=make('option',null,l);o.value=v;select.append(o)});select.value=x.jobTitle||'未設定';const saveState=make('span','hint','');saveState.setAttribute('aria-live','polite');select.dataset.savedValue=x.jobTitle||'未設定';select.addEventListener('change',async()=>{select.disabled=true;saveState.textContent='儲存中…';try{await api(`/admin/users/${x.id}`,{method:'PATCH',body:JSON.stringify({jobTitle:select.value})});select.dataset.savedValue=select.value;saveState.textContent='已儲存'}catch{select.value=select.dataset.savedValue;saveState.textContent='儲存失敗，請重試'}finally{select.disabled=false}});controls.append(select,saveState);if(x.role!=='admin'){const reset=make('button','mini','重設初始密碼');reset.type='button';reset.addEventListener('click',async()=>{if(confirm(`將 ${x.login} 的密碼重設為初始密碼？`)){await api(`/admin/users/${x.id}/reset`,{method:'POST'});await loadAdmin()}});controls.append(reset)}row.append(info,controls);users.append(row)});audit.replaceChildren();a.changes.forEach(x=>{const time=new Date(x.changedAt).toLocaleString('zh-TW'),who=`${x.actorJobTitle||'未設定職務'} · ${x.actor}`;const action=x.changeType==='activity'?x.field:(x.changeType==='account'?'帳號職務變更':x.field==='deleted'?'刪除工作':x.field==='status'&&x.newValue==='done'?'勾選完成':'工作欄位變更');const detail=x.changeType==='activity'?(x.details||x.newValue||''):`${x.field}${x.field==='status'&&x.newValue==='done'?'（完成）':''}：${x.oldValue||'（空）'} → ${x.newValue||'（空）'}`;audit.append(make('div',null,`${time} · ${who} · ${action}${x.target?'「'+x.target+'」':''}${detail?'：'+detail:''}`))})}
+      function downloadFile(blob,name){
+        const a=make('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();
+        setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+      }
+      // ZIP store mode. Keep the original attachment bytes and include their UUID paths.
+      async function backupZip(entries){
+        const encoder=new TextEncoder(),parts=[],directory=[];
+        const table=Array.from({length:256},(_,i)=>{for(let j=0;j<8;j++)i=(i>>>1)^((i&1)?0xedb88320:0);return i});
+        let offset=0,size=0;
+        if(entries.length>=65535)throw Error('檔案數量超過 ZIP 上限');
+        for(const [name,blob] of entries){
+          const path=encoder.encode(name),bytes=new Uint8Array(await blob.arrayBuffer());
+          let crc=-1;for(const v of bytes)crc=(crc>>>8)^table[(crc^v)&255];
+          const local=new Uint8Array(30),central=new Uint8Array(46);
+          const l=new DataView(local.buffer),c=new DataView(central.buffer);
+          l.setUint32(0,0x04034b50,true);l.setUint16(4,20,true);l.setUint16(6,2048,true);l.setUint16(12,33,true);
+          l.setUint32(14,~crc,true);l.setUint32(18,bytes.length,true);l.setUint32(22,bytes.length,true);l.setUint16(26,path.length,true);
+          c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);central.set(local.subarray(4),6);c.setUint32(42,offset,true);
+          parts.push(local,path,blob);directory.push(central,path);offset+=30+path.length+bytes.length;size+=46+path.length;
+          if(offset+size>=4294967295)throw Error('備份超過 4 GB，請分批處理');
+        }
+        const end=new DataView(new ArrayBuffer(22));end.setUint32(0,0x06054b50,true);end.setUint16(8,entries.length,true);end.setUint16(10,entries.length,true);end.setUint32(12,size,true);end.setUint32(16,offset,true);
+        return new Blob([...parts,...directory,end.buffer],{type:'application/zip'})
+      }
+      async function backupRequest(query='',body){
+        if(previewMode||currentUser?.role!=='admin')throw Error('僅限正式網站管理員');
+        const response=await fetch(API_BASE+'/api/admin/backups'+query,{method:body?'POST':'GET',headers:{authorization:'Bearer '+sessionStorage.getItem('sanyueSession'),'content-type':'application/json'},body:body?JSON.stringify(body):undefined});
+        if(!response.ok)throw Error(response.status===503?'尚未啟用備份空間':'無法完成備份操作，請重新登入或稍後再試');
+        return response
+      }
+      async function backupList(){
+        const data=await (await backupRequest()).json();
+        $('#backupPeriod').value=data.period;
+        const menu=$('#backupHistory');menu.replaceChildren();
+        for(const row of data.list){
+          const opt=make('option',null,new Date(row.time).toLocaleString('zh-TW',{timeZone:'Asia/Taipei'})+' · '+(row.id.startsWith('manual')?'手動':'定期'));
+          opt.value=row.id;menu.append(opt)
+        }
+        $('#getBackup').disabled=!data.list.length;
+        if(!data.list.length)menu.append(make('option',null,'尚無備份'))
+      }
+      async function exportBackup(id){
+        const query='?id='+encodeURIComponent(id),data=await (await backupRequest(query)).json();
+        const entries=[['data.json',new Blob([JSON.stringify(data,null,2)])]];
+        for(const [i,f] of data.files.entries()){
+          $('#backupMsg').textContent='正在下載附件 '+(i+1)+' / '+data.files.length;
+          const blob=await (await backupRequest(query+'&file='+i)).blob();
+          if(blob.size!==f.size)throw Error('附件不完整，請重試');
+          entries.push([f.key+'-'+f.metadata.name.replace(/[\\/:*?"<>|]/g,'_'),blob])
+        }
+        downloadFile(await backupZip(entries),'三月花見-'+data.createdAt.slice(0,10)+'-'+id+'.zip')
+      }
+      async function backupAction(action){
+        const msg=$('#backupMsg'),buttons=$('#backupControls');
+        buttons.disabled=true;msg.textContent='處理中…';
+        try{
+          if(action==='save')await backupRequest('',{period:$('#backupPeriod').value});
+          if(action==='create')await exportBackup((await (await backupRequest('',{action:'create'})).json()).id);
+          if(action==='get')await exportBackup($('#backupHistory').value);
+          await backupList();
+          msg.textContent=action==='save'?'已儲存週期':action==='list'?'':'已送出 ZIP 下載'
+        }catch(e){msg.textContent=e.message}finally{buttons.disabled=false}
+      }
+      $('#backupOpen').onclick=()=>{$('#backupDialog').showModal();backupAction('list')};
+      $('#savePeriod').onclick=()=>backupAction('save');
+      $('#makeBackup').onclick=()=>backupAction('create');
+      $('#getBackup').onclick=()=>backupAction('get');
+      $('#workExport').onclick=()=>{
+        const end=todayISO(),d=new Date(end+'T00:00:00Z');d.setUTCDate(d.getUTCDate()-29);
+        $('#pdfStart').value=d.toISOString().slice(0,10);$('#pdfEnd').value=end;$('#pdfError').textContent='';$('#pdfDialog').showModal()
+      };
+      $('#pdfForm').onsubmit=e=>{
+        e.preventDefault();
+        const start=$('#pdfStart').value,end=$('#pdfEnd').value;
+        if(start>end){$('#pdfError').textContent='開始日期不能晚於結束日期';return}
+        const rows=tasks.filter(t=>[t.dueDate,completedDate(t)].some(d=>d>=start&&d<=end)).sort((a,b)=>a.dueDate.localeCompare(b.dueDate));
+        if(!rows.length){$('#pdfError').textContent='這段期間沒有工作，請調整日期。';return}
+        $('#pdfDialog').close();
+        workPDF(rows,start,end)
+      };
+      function workPDF(rows,start,end){
+        const canvas=make('canvas');canvas.width=1240;canvas.height=1754;
+        const ctx=canvas.getContext('2d'),images=[];
+        let y=0;
+        function line(text,x,top,size,color,bold=false){
+          ctx.font=(bold?'bold ':'')+size+'px sans-serif';ctx.fillStyle=color;ctx.fillText(text,x,top)
+        }
+        function page(){
+          ctx.fillStyle='#ffffff';ctx.fillRect(0,0,1240,1754);
+          line('三月花見社區　工作報表',72,100,46,'#27583f',true);
+          line(start+' 至 '+end+'　到期或完成 · 共 '+rows.length+' 筆',72,158,26,'#52675c');
+          line('第 '+(images.length+1)+' 頁',1030,1685,24,'#52675c');y=218
+        }
+        function finish(){
+          images.push(Uint8Array.from(atob(canvas.toDataURL('image/jpeg',.94).split(',')[1]),c=>c.charCodeAt(0)))
+        }
+        function write(value,bold=false){
+          const size=bold?31:26;
+          ctx.font=(bold?'bold ':'')+size+'px sans-serif';
+          const emit=text=>{if(y>1600){finish();page()}line(text,72,y,size,bold?'#21513c':'#26352f',bold);y+=44};
+          for(const part of value.split('\n')){
+            let buffer='';
+            for(const char of part){if(ctx.measureText(buffer+char).width>1090){emit(buffer);buffer=''}buffer+=char}
+            emit(buffer)
+          }
+        }
+        page();
+        rows.forEach((t,i)=>{
+          if(y>1430){finish();page()}
+          const state=t.status==='done'?'已完成':t.status==='in_progress'?'處理中':'待確認';
+          write((i+1)+'. '+t.title,true);
+          write([state,t.category||'未分類',t.assignee||'尚未指派',t.contractId?'合約提醒':periods[frequencyOf(t)]||'不定期'].join('　'));
+          write('應完成 '+t.dueDate+' '+(t.dueTime||'')+(t.status==='done'?'　實際完成 '+(completedDate(t)||'無紀錄'):''));
+          if(t.details)write('備註　'+t.details);
+          y+=28
+        });finish();
+        const pieces=[],offsets=[0];let pos=0;
+        function put(x){pieces.push(x);pos+=typeof x==='string'?x.length:x.length}
+        function obj(n,body,stream){
+          offsets[n]=pos;put(n+' 0 obj\n'+body+'\n');
+          if(stream){put('stream\n');put(stream);put('\nendstream\n')}
+          put('endobj\n')
+        }
+        put('%PDF-1.4\n');obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+        obj(2,'<< /Type /Pages /Count '+images.length+' /Kids ['+images.map((_,i)=>(3+3*i)+' 0 R').join(' ')+'] >>');
+        images.forEach((img,i)=>{
+          const n=3+i*3,cmd='q 595 0 0 842 0 0 cm /Im Do Q';
+          obj(n,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im '+(n+1)+' 0 R >> >> /Contents '+(n+2)+' 0 R >>');
+          obj(n+1,'<< /Type /XObject /Subtype /Image /Width 1240 /Height 1754 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+img.length+' >>',img);
+          obj(n+2,'<< /Length '+cmd.length+' >>',cmd)
+        });
+        const xref=pos;put('xref\n0 '+offsets.length+'\n0000000000 65535 f \n');
+        for(const offset of offsets.slice(1))put(String(offset).padStart(10,'0')+' 00000 n \n');
+        put('trailer\n<< /Size '+offsets.length+' /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF');
+        downloadFile(new Blob(pieces,{type:'application/pdf'}),'工作報表-'+start+'-'+end+'.pdf')
+      }
       $('#adminButton').addEventListener('click',async()=>{try{await loadAdmin();$('#adminDialog').showModal()}catch{alert('載入管理資料失敗，請重新登入。')}});
       $('#newUserForm').addEventListener('submit',async e=>{e.preventDefault();showError('#adminError','');try{await api('/admin/users',{method:'POST',body:JSON.stringify({login:$('#newUserLogin').value.trim(),jobTitle:$('#newUserJobTitle').value})});$('#newUserLogin').value='';$('#newUserJobTitle').value='';await loadAdmin()}catch{showError('#adminError','建立失敗：請確認信箱尚未建立，並稍後重試。')}});
       $('#addButton').addEventListener('click',()=>{if(!currentUser){$('#loginDialog').showModal();$('#loginName').focus();return}if(currentUser.mustChangePassword){$('#passwordDialog').showModal();return}openNew()});
